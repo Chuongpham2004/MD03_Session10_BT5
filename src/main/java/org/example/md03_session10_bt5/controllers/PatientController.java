@@ -30,7 +30,6 @@ public class PatientController {
         if (currentAge > 120) {
             log.warn("Cảnh báo: Bệnh nhân {} có số tuổi quá cao ({} tuổi). Cần kiểm tra lại tính hợp lệ của dữ liệu!",
                     request.getFullName(), currentAge);
-            ;
         }
         Patient patient = patientService.createPatient(request);
         return ResponseEntity.ok(patient);
