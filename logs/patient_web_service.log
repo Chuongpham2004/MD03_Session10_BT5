@@ -130,3 +130,140 @@
 2026-07-22T15:47:37.998+07:00  INFO 22156 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-07-22T15:47:38.001+07:00  INFO 22156 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 2026-07-22T15:47:38.004+07:00  INFO 22156 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-07-22T16:05:58.759+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : Starting Md03Session10Bt5Application using Java 17.0.18 with PID 21512 (C:\Users\DELL\IdeaProjects\MD03_Session10_BT5\build\classes\java\main started by DELL in C:\Users\DELL\IdeaProjects\MD03_Session10_BT5)
+2026-07-22T16:05:58.763+07:00 DEBUG 21512 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-22T16:05:58.764+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : No active profile set, falling back to 1 default profile: "default"
+2026-07-22T16:05:58.815+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-22T16:05:58.816+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-22T16:05:59.553+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-22T16:05:59.630+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 2 JPA repository interfaces.
+2026-07-22T16:06:00.112+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-07-22T16:06:00.127+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-22T16:06:00.127+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-22T16:06:00.175+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1358 ms
+2026-07-22T16:06:00.359+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-22T16:06:00.433+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-22T16:06:01.016+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-22T16:06:01.065+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-22T16:06:01.296+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@12705b68
+2026-07-22T16:06:01.299+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-22T16:06:01.376+07:00  WARN 21512 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-22T16:06:01.407+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-22T16:06:02.506+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-22T16:06:02.620+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-22T16:06:02.718+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-22T16:06:02.885+07:00  WARN 21512 --- [MD03_Session10_BT5] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-22T16:06:03.296+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-07-22T16:06:03.304+07:00  INFO 21512 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : Started Md03Session10Bt5Application in 5.087 seconds (process running for 5.656)
+2026-07-22T16:06:31.888+07:00  INFO 21512 --- [MD03_Session10_BT5] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-22T16:06:31.888+07:00  INFO 21512 --- [MD03_Session10_BT5] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-22T16:06:31.890+07:00  INFO 21512 --- [MD03_Session10_BT5] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-07-22T16:06:31.987+07:00  INFO 21512 --- [MD03_Session10_BT5] [http-nio-8080-exec-1] o.e.m.controllers.TestController         : Bat dau goi API test loi...
+2026-07-22T16:06:31.989+07:00 ERROR 21512 --- [MD03_Session10_BT5] [http-nio-8080-exec-1] o.e.m.exceptions.GlobalExceptionHandler  : Lỗi hệ thống nghiêm trọng xảy ra: 
+
+java.lang.ArithmeticException: / by zero
+	at org.example.md03_session10_bt5.controllers.TestController.testSystemError(TestController.java:17) ~[main/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.22.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.22.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-07-22T16:06:32.041+07:00  WARN 21512 --- [MD03_Session10_BT5] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.ArithmeticException: / by zero]
+2026-07-22T16:07:18.450+07:00  INFO 21512 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-22T16:07:18.532+07:00  INFO 21512 --- [MD03_Session10_BT5] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-22T16:07:18.535+07:00  INFO 21512 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-22T16:07:18.538+07:00  INFO 21512 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-22T16:07:18.541+07:00  INFO 21512 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-07-22T16:07:31.337+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : Starting Md03Session10Bt5Application using Java 17.0.18 with PID 18580 (C:\Users\DELL\IdeaProjects\MD03_Session10_BT5\build\classes\java\main started by DELL in C:\Users\DELL\IdeaProjects\MD03_Session10_BT5)
+2026-07-22T16:07:31.340+07:00 DEBUG 18580 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-22T16:07:31.340+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : No active profile set, falling back to 1 default profile: "default"
+2026-07-22T16:07:31.381+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-22T16:07:31.381+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-22T16:07:31.895+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-22T16:07:31.939+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 2 JPA repository interfaces.
+2026-07-22T16:07:32.355+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-07-22T16:07:32.369+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-22T16:07:32.370+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-22T16:07:32.414+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1032 ms
+2026-07-22T16:07:32.586+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-22T16:07:32.654+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-22T16:07:33.202+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-22T16:07:33.244+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-22T16:07:33.447+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@74d556b1
+2026-07-22T16:07:33.448+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-22T16:07:33.498+07:00  WARN 18580 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-22T16:07:33.527+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-22T16:07:34.599+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-22T16:07:34.695+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-22T16:07:34.791+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-22T16:07:34.915+07:00  WARN 18580 --- [MD03_Session10_BT5] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-22T16:07:35.335+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-07-22T16:07:35.342+07:00  INFO 18580 --- [MD03_Session10_BT5] [restartedMain] o.e.m.Md03Session10Bt5Application        : Started Md03Session10Bt5Application in 4.475 seconds (process running for 5.119)
+2026-07-22T16:08:32.461+07:00  INFO 18580 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-22T16:08:32.537+07:00  INFO 18580 --- [MD03_Session10_BT5] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-22T16:08:32.540+07:00  INFO 18580 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-22T16:08:32.543+07:00  INFO 18580 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-22T16:08:32.545+07:00  INFO 18580 --- [MD03_Session10_BT5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
